@@ -1,0 +1,27 @@
+\documentclass[11pt,letterpaper]{report}
+
+% ===================== COMPILAR CON pdfLaTeX =====================
+% Este archivo es solo el "esqueleto": la configuración y cada sección
+% viven en archivos separados dentro de preambulo.tex, secciones/ y
+% capitulos/, para que sea más fácil editar el documento por partes.
+
+\input{preambulo}
+
+\begin{document}
+
+\input{secciones/portada}
+\input{secciones/resumen}
+\input{secciones/indice}
+\input{secciones/indice_figuras}
+\input{secciones/indice_tablas}
+
+\input{capitulos/01_introduccion}
+\input{capitulos/02_metodologia}
+\input{capitulos/03_resultados}
+\input{capitulos/04_conclusiones}
+\input{capitulos/05_anexos}
+\input{capitulos/06_referencias}
+
+\input{secciones/contraportada}
+
+\end{document}

@@ -1,0 +1,106 @@
+% ============================================================
+% preambulo.tex
+% Paquetes, colores, datos editables y formato general del
+% documento. Este es el único archivo que normalmente necesitas
+% tocar para cambiar el título, nombres de asesores, colores, etc.
+% ============================================================
+
+% ===================== PAQUETES =====================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[left=3cm,right=3cm,top=2cm,bottom=2.5cm,headheight=14pt]{geometry}
+\usepackage{helvet}                 % Fuente tipo Arial
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xurl}
+
+\definecolor{uppurple}{HTML}{660066}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=uppurple,
+    urlcolor=uppurple,
+    citecolor=black,
+    pdftitle={Proyecto de Estadía Profesional}
+}
+
+% ===================== DATOS DEL PROYECTO =====================
+% Modifica estos campos; el resto del documento los usa automáticamente
+\newcommand{\tituloProyecto}{El título del proyecto va aquí}
+\newcommand{\areaConacyt}{VII}
+\newcommand{\areaConacytNombre}{Ingenierías y tecnologías}
+\newcommand{\nombreAlumno}{Nombre(s) apellido paterno y materno del estudiante}
+\newcommand{\gradoAsesorTecnico}{Grado}
+\newcommand{\nombreAsesorTecnico}{Nombre(s) apellido paterno y materno del(@) asesor@ técnic@}
+\newcommand{\gradoAsesorAcademico}{Grado}
+\newcommand{\nombreAsesorAcademico}{Nombre(s) apellido paterno y materno del(@) asesor@ académic@}
+\newcommand{\lugarFecha}{Juan C. Bonilla, Puebla, México.}
+\newcommand{\fechaCuatrimestre}{Fecha fin de cuatrimestre}
+\newcommand{\carreraPortada}{Ingeniería en Tecnologías de la Información}
+\newcommand{\carreraPie}{Ingeniería en Tecnologías de la Información}
+\newcommand{\nombreAlumnoContraportada}{Nombre del alumno}
+\newcommand{\nombreAsesorTecnicoContraportada}{Nombre del asesor técnico}
+\newcommand{\nombreAsesorAcademicoContraportada}{Nombre del asesor académico}
+
+% ===================== ENCABEZADO / PIE DE PÁGINA =====================
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\bfseries UPPuebla -- \carreraPie}
+\fancyfoot[R]{\footnotesize\bfseries\thepage}
+
+\fancypagestyle{plain}{
+    \fancyhf{}
+    \renewcommand{\headrulewidth}{0pt}
+    \fancyfoot[L]{\footnotesize\bfseries UPPuebla -- \carreraPie}
+    \fancyfoot[R]{\footnotesize\bfseries\thepage}
+}
+
+% Estilo sin pie de página (se usa solo en la portada)
+\fancypagestyle{sinpie}{
+    \fancyhf{}
+    \renewcommand{\headrulewidth}{0pt}
+}
+
+% ===================== FORMATO DE TÍTULOS =====================
+% Capítulos: "1. Introducción" en negritas + regla morada debajo
+\titleformat{\chapter}[block]
+  {\bfseries\fontsize{20}{24}\selectfont}
+  {\thechapter.}
+  {0.4em}
+  {}
+  [\vspace{2pt}{\color{uppurple}\titlerule[1.5pt]}\vspace{6pt}]
+\titlespacing*{\chapter}{0pt}{0pt}{6pt}
+
+\titleformat{\section}
+  {\bfseries\normalsize}
+  {\thesection.}
+  {0.4em}
+  {}
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+
+\titleformat{\subsection}
+  {\bfseries\normalsize}
+  {\thesubsection}
+  {0.4em}
+  {}
+\titlespacing*{\subsection}{0pt}{8pt}{4pt}
+
+\setcounter{secnumdepth}{3}
+
+% Encabezados no numerados (Resumen, Índice, Índice de figuras...)
+% usan el mismo formato que \chapter pero sin número
+\newcommand{\tituloSinNumero}[1]{%
+  \begingroup
+  \bfseries\fontsize{20}{24}\selectfont #1\par
+  \vspace{2pt}{\color{uppurple}\rule{\linewidth}{1.5pt}}\vspace{10pt}
+  \endgroup
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}

@@ -1,0 +1,54 @@
+% ============================================================
+% secciones/portada.tex
+% Portada con el recuadro morado ocupando toda la página física
+% (márgenes reducidos únicamente en esta página).
+% ============================================================
+\newgeometry{margin=1cm}
+\thispagestyle{sinpie}
+\setlength{\fboxrule}{1.6pt}
+\setlength{\fboxsep}{0pt}
+\noindent
+\fcolorbox{uppurple}{white}{%
+\begin{minipage}[t][\dimexpr\textheight-2\fboxrule-18pt\relax][c]{\dimexpr\textwidth-2\fboxrule\relax}
+\centering
+
+\textbf{\Large UNIVERSIDAD POLITÉCNICA DE PUEBLA}\\[4pt]
+\textbf{\large\carreraPortada}
+
+\vspace{30pt}
+\includegraphics[width=5.2cm]{logo.png}
+\vspace{30pt}
+
+\textbf{\LARGE Proyecto de Estadía Profesional}
+
+\vspace{18pt}
+{\color{uppurple}\Large ``\tituloProyecto''}
+
+\vspace{16pt}
+\large Área temática del CONACYT: \areaConacyt\\
+\areaConacytNombre
+\normalsize
+
+\vspace{24pt}
+\textbf{\large Presenta:}\\[4pt]
+{\color{uppurple}\Large\textbf{\nombreAlumno}}\\
+{\color{uppurple}\textbf{(Utilizar mayúsculas y minúsculas)}}
+
+\vspace{26pt}
+\textbf{\large Asesor técnico}\\[4pt]
+{\color{uppurple}\gradoAsesorTecnico.\ \nombreAsesorTecnico}
+
+\vspace{16pt}
+\textbf{\large Asesor académico}\\[4pt]
+{\color{uppurple}\gradoAsesorAcademico.\ \nombreAsesorAcademico}
+
+\vspace{32pt}
+\begin{minipage}{0.85\linewidth}
+\raggedright
+\lugarFecha\hfill{\color{uppurple}\fechaCuatrimestre}
+\end{minipage}
+
+\end{minipage}%
+}
+\clearpage
+\restoregeometry
